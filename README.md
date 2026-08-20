@@ -59,5 +59,5 @@ python bot.py
     Переезд с SQLite на PostgreSQL
 
 ## Автор
-@kilzkalik
+@killzkalik
 Амир
